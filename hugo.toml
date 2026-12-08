@@ -6,4 +6,5 @@ title = "maja-ryszkowska.net"
     text = "about me"
 
 [[params.mainMenu]]
+    link = "/contact"
     text = "contact"
