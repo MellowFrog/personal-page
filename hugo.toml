@@ -3,3 +3,6 @@ title = "maja-ryszkowska.net"
 
 [[params.mainMenu]]
     text = "about me"
+
+[[params.mainMenu]]
+    text = "contact"
