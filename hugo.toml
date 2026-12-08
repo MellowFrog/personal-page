@@ -2,6 +2,7 @@ theme = "sam"
 title = "maja-ryszkowska.net"
 
 [[params.mainMenu]]
+    link = "/about"
     text = "about me"
 
 [[params.mainMenu]]
